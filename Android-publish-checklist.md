@@ -1,0 +1,1 @@
+https://developer.android.com/distribute/best-practices/launch/launch-checklist
